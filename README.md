@@ -101,12 +101,6 @@ porkchop-plotter/
   values), then grid resolution (the actual cause). Fixing the root
   cause made the extra filtering and smoothing code unnecessary.
 
-## Roadmap / what I'd add with more time
-
-- Add a second plot for arrival hyperbolic excess speed.
-- Support arbitrary planet pairs instead of hardcoding Earth → Mars.
-- Command-line arguments instead of hardcoded configuration in `main.py`.
-
 ## Requirements
 
 - Python 3.10+
