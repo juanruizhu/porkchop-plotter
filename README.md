@@ -1,6 +1,6 @@
-# Earth-Mars Porkchop Plot Generator
+# Earth Mars Porkchop Plot Generator
 
-A tool for generating porkchop plots — the classic departure-date vs.
+A tool for generating porkchop plots, the classic departure-date vs.
 arrival-date contour maps used in interplanetary mission design to
 identify efficient launch windows.
 
@@ -26,7 +26,7 @@ trajectories.
    (Izzo's 2015 algorithm), to find the transfer orbit connecting
    Earth's position at departure to Mars's position at arrival.
 3. **Derives C3 (characteristic energy)** and total delta-v for each
-   pair — the standard metric launch providers use to specify mission
+   pair, the standard metric launch providers use to specify mission
    injection energy requirements.
 4. **Sweeps a full grid** of departure × arrival dates and plots a
    line-contour porkchop map: solid contour lines for C3, dashed
